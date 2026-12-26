@@ -39,4 +39,24 @@ Given: The teacher is on the login page
 When: The teacher enters correct login details
 Then: The system should log in the teacher
 
-US-3: 
+US-3: Mark Attendance 
+Given: The teacher is on attendance dashboard
+When: Teacher marks the attendance 
+Then: Attendance records are updated
+
+US-4: Update results
+Given: The teacher is on results dashboard
+When: Teacher updates the results
+Then: Results are available
+
+US-5: View records 
+Given: Student is on records dashboard
+When: Student can view their results and attendance records
+Then: Results and attendance records are available 
+
+US-6: Manage students and teachers
+Given: Admin is on update dashboard
+When: Admin add or remove students and teachers 
+Then: Student and teacher is add or remove
+
+
